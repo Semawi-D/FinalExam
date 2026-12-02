@@ -12,3 +12,4 @@ C:\Users\semuk\CSCI1250\FinalExam\FinalExam\obj\Debug\net10.0\refint\FinalExam.d
 C:\Users\semuk\CSCI1250\FinalExam\FinalExam\obj\Debug\net10.0\FinalExam.pdb
 C:\Users\semuk\CSCI1250\FinalExam\FinalExam\obj\Debug\net10.0\FinalExam.genruntimeconfig.cache
 C:\Users\semuk\CSCI1250\FinalExam\FinalExam\obj\Debug\net10.0\ref\FinalExam.dll
+C:\Users\semuk\CSCI1250\FinalExam\FinalExam\obj\Debug\net10.0\FinalExam.sourcelink.json

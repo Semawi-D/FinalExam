@@ -15,6 +15,7 @@ Question8();
 Question9();
 Question10();
 Question11();
+Question12();
 
 
 static void Question1(){
@@ -178,4 +179,16 @@ static void Question11()
             Console.WriteLine();
         }
         Console.WriteLine("");
+}
+static double CelsiusToFahrenheit(double celsius)
+    {
+        return (celsius * 9.0 / 5.0) + 32;
+    }
+static void Question12()
+{
+    Console.Write("Temperature in Celsius: ");
+        double celsius = double.Parse(Console.ReadLine()!);
+
+        double fahrenheit = CelsiusToFahrenheit(celsius);
+        Console.WriteLine($"{celsius} Celsius is {fahrenheit:F1} Fahrenheit.");
 }
